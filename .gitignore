@@ -1,0 +1,4 @@
+node_modules/
+# Puzzle inputs are personal and should not be published (see AoC FAQ).
+days/*/input.txt
+.DS_Store
