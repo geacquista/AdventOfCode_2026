@@ -25,10 +25,10 @@ const example = `57
 76
 `;
 
-test("part 1 example", () => {
+test("day 1, part 1 example", () => {
   assert.equal(part1(example), 186276);
 });
 
-test("part 2 example", () => {
+test("day 1, part 2 example", () => {
   assert.equal(part2(example), 193050);
 });

@@ -6,7 +6,7 @@ TypeScript solutions for [Advent of Code 2026](https://adventofcode.com/2026).
 
 ```bash
 npm run solve -- NN                 # run both parts against days/NN/input.txt
-npm test days/NN/solution.test.ts   # run all tests
+npm test                            # run all tests
 ```
 
 Each day lives in `days/NN/`:
