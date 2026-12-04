@@ -1,5 +1,3 @@
-import { parseInput } from "../../src/lib/input.ts";
-
 /**
  * Analyze your list of IDs. 
  * What do you get if you multiply together the three IDs which appear most often?
@@ -38,4 +36,15 @@ function getResult(sortedList: [string, number][], logText: string): number {
   console.log(logText, targetedIds);
 
   return targetedIds.reduce((prev, curr) => prev * curr, 1);
+}
+
+function parseInput(text: string): string[] {
+  const normalizedText = text.replaceAll("\r\n", "\n");
+  
+  let end = normalizedText.length;
+  while (end > 0 && normalizedText[end - 1] === "\n") {
+    end--;
+  }
+
+  return normalizedText.slice(0, end).split("\n");
 }

@@ -5,8 +5,8 @@ TypeScript solutions for [Advent of Code 2026](https://adventofcode.com/2026).
 ## Usage (Node 24)
 
 ```bash
-npm run solve -- NN                 # run both parts against days/NN/input.txt
-npm test                            # run all tests
+npm run solve -- NN                   # run both parts against days/NN/input.txt
+node --test days/NN/solution.test.ts   # run test opt  --test-name-pattern="day NN, part 2"
 ```
 
 Each day lives in `days/NN/`:
